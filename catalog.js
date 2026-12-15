@@ -164,12 +164,12 @@ extension["创世纪"] = {
 };
 
 extension["十周年-AI优化版"] = {
-	"date": "2026/11/20",
+	"date": "2026/12/15",
 	"intro": "在不修改原版十周年角色技能与数值的前提下，优化购买、合成、技能发动、目标选择和资源保留等AI决策。",
 	"author": "蒙牛 / Codex",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.16",
+	"version": "1.17",
 	"files": [
 		"README.md",
 		"extension.js",
@@ -180,12 +180,12 @@ extension["十周年-AI优化版"] = {
 };
 
 extension["十周年-噩梦人机"] = {
-	"date": "2026/12/07",
+	"date": "2026/12/15",
 	"intro": "内置十周年AI优化版，为十周年及破晓共99名独立角色提供198项噩梦强化，支持最多三名玩家联机合作 PvE。",
 	"author": "蒙牛 / Codex",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.19",
+	"version": "1.20",
 	"files": [
 		"README.md",
 		"extension.js",
@@ -391,7 +391,7 @@ extension["十周年-噩梦人机"] = {
 		"image/character/chibi/nightmare/zhenLongNvWang.webp",
 		"image/character/chibi/nightmare/zhoushushi.webp"
 	],
-	"size": "12.77MB"
+	"size": "12.18MB"
 };
 
 extension["宿命挽歌"] = {
@@ -704,10 +704,10 @@ extension["百年战争·序章"] = {
 };
 
 extension["百年战争·纷争"] = {
-	"date": "2026/12/06",
+	"date": "2026/12/08",
 	"intro": "百年战争系列第二篇，收录16名原创角色及其技能、专属牌与资源机制，呈现五大阵营冲突中的策略交锋与角色协作。",
 	"author": "北风/蒙牛",
-	"version": "0.1.0-dev",
+	"version": "0.1.1-dev",
 	"netdisk": "",
 	"forum": "",
 	"files": [
