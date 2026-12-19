@@ -3,7 +3,7 @@ extension["十周年-噩梦人机"] = {
     "author": "蒙牛 / Codex",
     "netdisk": "",
     "forum": "",
-    "version": "1.21",
+    "version": "1.22",
     "files": [
         "README.md",
         "extension.js",

@@ -21,7 +21,7 @@ extension["无名杯UI优化包"] = {
 	"author": "蒙牛 / Codex",
 	"netdisk": "",
 	"forum": "",
-	"version": "2.27",
+	"version": "2.28",
 	"files": [
 		"README.md",
 		"audio/bgm/battle/CRASHER.mp3",
@@ -86,7 +86,7 @@ extension["无名杯UI优化包"] = {
 		"package.js",
 		"waterbear.css"
 	],
-	"size": "26.85MB"
+	"size": "25.60MB"
 };
 
 extension["十周年语音包"] = {
@@ -125,7 +125,7 @@ extension["创世纪"] = {
 	"author": "蒙牛",
 	"netdisk": "",
 	"forum": "",
-	"version": "2.21",
+	"version": "2.22",
 	"files": [
 		"LICENSE",
 		"README.md",
@@ -169,7 +169,7 @@ extension["十周年-AI优化版"] = {
 	"author": "蒙牛 / Codex",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.18",
+	"version": "1.19",
 	"files": [
 		"README.md",
 		"extension.js",
@@ -185,7 +185,7 @@ extension["十周年-噩梦人机"] = {
 	"author": "蒙牛 / Codex",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.21",
+	"version": "1.22",
 	"files": [
 		"README.md",
 		"extension.js",
@@ -391,7 +391,7 @@ extension["十周年-噩梦人机"] = {
 		"image/character/chibi/nightmare/zhenLongNvWang.webp",
 		"image/character/chibi/nightmare/zhoushushi.webp"
 	],
-	"size": "12.18MB"
+	"size": "12.20MB"
 };
 
 extension["宿命挽歌"] = {
@@ -454,7 +454,7 @@ extension["峡谷幻音"] = {
 	"author": "蒙牛",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.24",
+	"version": "1.25",
 	"files": [
 		"LICENSE",
 		"README.md",
@@ -526,7 +526,7 @@ extension["bigcowcow"] = {
 	"author": "蒙牛",
 	"netdisk": "",
 	"forum": "",
-	"version": "2.25",
+	"version": "2.26",
 	"files": [
 		"LICENSE",
 		"README.md",
@@ -594,7 +594,7 @@ extension["轮回遗梦"] = {
 	"author": "蒙牛",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.16",
+	"version": "1.17",
 	"files": [
 		"README.md",
 		"audio-data/manifest.json",
@@ -654,7 +654,7 @@ extension["百年战争·序章"] = {
 	"author": "北风/蒙牛",
 	"netdisk": "",
 	"forum": "",
-	"version": "0.2.12-dev",
+	"version": "0.2.13-dev",
 	"files": [
 		"README.md",
 		"audio-data/manifest.json",
@@ -707,7 +707,7 @@ extension["百年战争·纷争"] = {
 	"date": "2026/12/08",
 	"intro": "百年战争系列第二篇，收录16名原创角色及其技能、专属牌与资源机制，呈现五大阵营冲突中的策略交锋与角色协作。",
 	"author": "北风/蒙牛",
-	"version": "0.1.1-dev",
+	"version": "0.1.2-dev",
 	"netdisk": "",
 	"forum": "",
 	"files": [
@@ -767,5 +767,65 @@ extension["百年战争·纷争"] = {
 		"mark_bnzz_zhuiLie.webp",
 		"package.js"
 	],
-	"size": "17.39MB"
+	"size": "17.40MB"
+};
+
+extension["百年战争·变局"] = {
+	"date": "2026/12/20",
+	"intro": "百年战争系列第三篇，收录15名原创角色及其技能、专属牌与资源机制，展开星界势力变化下的新战局。",
+	"author": "北风/蒙牛",
+	"version": "0.1.0-dev",
+	"netdisk": "",
+	"forum": "",
+	"files": [
+		"README.md",
+		"audio-data/manifest.json",
+		"audio-data/pack-723f52467dfe554c1d046fc7ee21e14e8986b8c9e8db536cb500d3ca156c6362.json",
+		"audio-data/pack-7fe7ae1520eaf235136dbb5d115e5825c34e1e0bc15b8d42b37aa89ff40d24cb.json",
+		"audio-data/pack-dc94e261ea69a904949a96aef259f23f0cfac28db88c5714f478c70cd74afe3e.json",
+		"bnzz_anHunSheShou.webp",
+		"bnzz_daiLiRen.webp",
+		"bnzz_diYueZhe.webp",
+		"bnzz_geJi.webp",
+		"bnzz_huangJinShengZuo.webp",
+		"bnzz_lianJinXueZhe.webp",
+		"bnzz_naiLuoTianShi.webp",
+		"bnzz_qiangPaoShi.webp",
+		"bnzz_qingZhiZhouShi.webp",
+		"bnzz_renShuShaoNv.webp",
+		"bnzz_shengTingCaiJueGuan.webp",
+		"bnzz_shouMiRen.webp",
+		"bnzz_songFaZhe.webp",
+		"bnzz_weiZaoShi.webp",
+		"bnzz_xinShi.webp",
+		"extension.js",
+		"info.json",
+		"mark_bnzz_anHun.webp",
+		"mark_bnzz_baoNueXingTai.webp",
+		"mark_bnzz_duSu.webp",
+		"mark_bnzz_fuLing.webp",
+		"mark_bnzz_huiLu.webp",
+		"mark_bnzz_hunDunSuoLian.webp",
+		"mark_bnzz_hunDunSuoLianActive.webp",
+		"mark_bnzz_jiaJi.webp",
+		"mark_bnzz_jianYin.webp",
+		"mark_bnzz_jinMoLingYu.webp",
+		"mark_bnzz_longYueQiShan.webp",
+		"mark_bnzz_poSuiXingChen.webp",
+		"mark_bnzz_qiHeiXingTuan.webp",
+		"mark_bnzz_riZhaoTaStack.webp",
+		"mark_bnzz_shenWeiTaStack.webp",
+		"mark_bnzz_shengJianTaStack.webp",
+		"mark_bnzz_shengYuJieJieDome.webp",
+		"mark_bnzz_taDian.webp",
+		"mark_bnzz_wanXiangTaStack.webp",
+		"mark_bnzz_weiXingBei.webp",
+		"mark_bnzz_wuXinXingTai.webp",
+		"mark_bnzz_xinJian.webp",
+		"mark_bnzz_xuYuan.webp",
+		"mark_bnzz_zhou.webp",
+		"mark_bnzz_zhuangYao.webp",
+		"package.js"
+	],
+	"size": "11.88MB"
 };

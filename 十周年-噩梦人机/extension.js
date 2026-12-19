@@ -8513,7 +8513,8 @@
                     .set("oncard", function () {
                         _status.event.yingZhan = true;
                     }).forResult();
-                if (result.bool) trigger.weiMingZhong();
+                // 【乘风驭步】等响应可能在等待应战期间结束本事件并恢复原攻击目标。
+                if (!event.finished && result.bool) trigger.weiMingZhong();
             };
         }
 
@@ -12009,7 +12010,7 @@
 
     return {
         name: extensionName,
-        version: "1.21",
+        version: "1.22",
         editable: false,
         arenaReady: function () {
             installNightmarePortraits();

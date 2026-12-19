@@ -2525,8 +2525,7 @@
                         },
                         "filter": function(event, player) {
                     return player.canBiShaShuiJing() &&
-                        player.countZhiShiWu('miaoYun') >= 2 &&
-                        lib.skill.yiJiBaoPai.getCards(player).length < 4;
+                        player.countZhiShiWu('miaoYun') >= 2;
                 },
                         "content": async function(event, trigger, player) {
                     await player.removeBiShaShuiJing();
@@ -2671,9 +2670,6 @@
                         "add": async function(player, cards, shown) {
                     cards = (Array.isArray(cards) ? cards : [cards])
                         .filter(Boolean);
-                    var room = 4 - lib.skill.yiJiBaoPai
-                        .getCards(player).length;
-                    cards = cards.slice(0, Math.max(0, room));
                     if(!cards.length) return [];
                     if(!shown) {
                         await player.showCards(
@@ -2686,6 +2682,12 @@
                         player,
                         'yiJiBaoPai'
                     );
+                    var held = lib.skill.yiJiBaoPai.getCards(player);
+                    if(held.length > 4) {
+                        var result = await player.chooseCardButton(held, held.length - 4, true, get.translation('yiJiBaoPai'))
+                            .set('ai', b => 8 - get.value(b.link)).forResult();
+                        await lib.skill.yiJiBaoPai.discard(player, result.links);
+                    }
                     lib.skill.yiJiBaoPai.playAudio(player);
                     return cards;
                 },
@@ -4436,7 +4438,7 @@
                     if(!player.hasSkill(targetSkill)) {
                         player.addSkill(targetSkill);
                     }
-                    var card = game.createCard2(faces[form]);
+                    var card = game.createCard2(faces[form], '', '');
                     var gain = player.addToExpansion(card, 'gain2');
                     gain.gaintag.add(targetSkill);
                     await gain;
@@ -5086,7 +5088,7 @@
             "author": "蒙牛",
             "diskURL": "",
             "forumURL": "",
-            "version": "2.25",
+            "version": "2.26",
         },
         "files": {
             "character": [

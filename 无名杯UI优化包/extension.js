@@ -324,7 +324,7 @@
         var limit = player.getZhiLiaoLimit();
         var amount = Math.max(0, Math.floor(Number(player.zhiLiao) || 0));
         if (!isFinite(limit) || limit < 0) limit = amount;
-        var slots = Math.max(1, Math.min(12, Math.ceil(limit)));
+        var slots = Math.min(12, Math.ceil(limit));
         var filled = Math.min(slots, amount);
         var overflow = Math.max(0, amount - slots);
         var fragment = document.createDocumentFragment();
