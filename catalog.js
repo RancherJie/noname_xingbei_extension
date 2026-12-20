@@ -704,10 +704,10 @@ extension["百年战争·序章"] = {
 };
 
 extension["百年战争·纷争"] = {
-	"date": "2026/12/08",
+	"date": "2026/12/20",
 	"intro": "百年战争系列第二篇，收录16名原创角色及其技能、专属牌与资源机制，呈现五大阵营冲突中的策略交锋与角色协作。",
 	"author": "北风/蒙牛",
-	"version": "0.1.2-dev",
+	"version": "0.1.3-dev",
 	"netdisk": "",
 	"forum": "",
 	"files": [
@@ -774,7 +774,7 @@ extension["百年战争·变局"] = {
 	"date": "2026/12/20",
 	"intro": "百年战争系列第三篇，收录15名原创角色及其技能、专属牌与资源机制，展开星界势力变化下的新战局。",
 	"author": "北风/蒙牛",
-	"version": "0.1.0-dev",
+	"version": "0.1.1-dev",
 	"netdisk": "",
 	"forum": "",
 	"files": [
@@ -817,7 +817,6 @@ extension["百年战争·变局"] = {
 		"mark_bnzz_shenWeiTaStack.webp",
 		"mark_bnzz_shengJianTaStack.webp",
 		"mark_bnzz_shengYuJieJieDome.webp",
-		"mark_bnzz_taDian.webp",
 		"mark_bnzz_wanXiangTaStack.webp",
 		"mark_bnzz_weiXingBei.webp",
 		"mark_bnzz_wuXinXingTai.webp",
@@ -827,5 +826,5 @@ extension["百年战争·变局"] = {
 		"mark_bnzz_zhuangYao.webp",
 		"package.js"
 	],
-	"size": "11.88MB"
+	"size": "11.87MB"
 };
