@@ -3031,7 +3031,7 @@
                     }
                     var cardName = manager.cardNames[skill];
                     if(!cardName) return false;
-                    var card = game.createCard2(cardName);
+                    var card = game.createCard2(cardName, '', '');
                     card.storage = card.storage || {};
                     if(token) {
                         card.storage.tianQiZhiZhuToken = token;
@@ -4658,7 +4658,7 @@
             "author": "蒙牛",
             "diskURL": "",
             "forumURL": "",
-            "version": "2.20",
+            "version": "2.22",
         },
         "files": {
             "character": [

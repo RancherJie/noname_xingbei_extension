@@ -3,7 +3,7 @@ extension["bigcowcow"] = {
     "author": "蒙牛",
     "netdisk": "",
     "forum": "",
-    "version": "2.24",
+    "version": "2.26",
     "files": [
         "LICENSE",
         "README.md",
