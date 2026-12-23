@@ -3,12 +3,12 @@ extension["十周年-AI优化版"] = {
     "author": "蒙牛 / Codex",
     "netdisk": "",
     "forum": "",
-    "version": "1.19",
+    "version": "1.20",
     "files": [
         "README.md",
         "extension.js",
         "info.json",
         "package.js"
     ],
-    "size": "0.46MB"
+    "size": "0.47MB"
 };
