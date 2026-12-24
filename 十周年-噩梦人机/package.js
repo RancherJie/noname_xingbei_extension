@@ -3,7 +3,7 @@ extension["十周年-噩梦人机"] = {
     "author": "蒙牛 / Codex",
     "netdisk": "",
     "forum": "",
-    "version": "1.22",
+    "version": "1.23",
     "files": [
         "README.md",
         "extension.js",
@@ -209,5 +209,5 @@ extension["十周年-噩梦人机"] = {
         "image/character/chibi/nightmare/zhenLongNvWang.webp",
         "image/character/chibi/nightmare/zhoushushi.webp",
     ],
-    "size": "12.18MB"
+    "size": "12.20MB"
 };

@@ -164,28 +164,28 @@ extension["创世纪"] = {
 };
 
 extension["十周年-AI优化版"] = {
-	"date": "2026/12/15",
+	"date": "2026/12/23",
 	"intro": "在不修改原版十周年角色技能与数值的前提下，优化购买、合成、技能发动、目标选择和资源保留等AI决策。",
 	"author": "蒙牛 / Codex",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.19",
+	"version": "1.20",
 	"files": [
 		"README.md",
 		"extension.js",
 		"info.json",
 		"package.js"
 	],
-	"size": "0.46MB"
+	"size": "0.47MB"
 };
 
 extension["十周年-噩梦人机"] = {
-	"date": "2026/12/15",
+	"date": "2026/12/23",
 	"intro": "内置十周年AI优化版，为十周年及破晓共99名独立角色提供198项噩梦强化，支持最多三名玩家联机合作 PvE。",
 	"author": "蒙牛 / Codex",
 	"netdisk": "",
 	"forum": "",
-	"version": "1.22",
+	"version": "1.23",
 	"files": [
 		"README.md",
 		"extension.js",
